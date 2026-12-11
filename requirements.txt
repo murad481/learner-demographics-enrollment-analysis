@@ -1,0 +1,15 @@
+# Streamlit dashboard
+streamlit>=1.38,<2.0
+plotly>=5.20,<7.0
+
+# Data analysis and workbook support
+pandas>=2.1,<3.0
+numpy>=1.26,<3.0
+openpyxl>=3.1,<4.0
+scipy>=1.11,<2.0
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+
+# Notebook workflow
+jupyter>=1.0,<2.0
+ipykernel>=6.25,<7.0

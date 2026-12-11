@@ -1,0 +1,327 @@
+{
+  "source_workbook": "EduPro Online Platform(1).xlsx",
+  "prepared": "9 December 2026",
+  "rows": {
+    "users": 3000,
+    "teachers": 60,
+    "courses": 60,
+    "transactions": 10000,
+    "joined_transactions": 10000
+  },
+  "quality": {
+    "missing_cells": {
+      "Users": 0,
+      "Teachers": 0,
+      "Courses": 0,
+      "Transactions": 0
+    },
+    "duplicate_primary_keys": {
+      "Users": 0,
+      "Teachers": 0,
+      "Courses": 0,
+      "Transactions": 0
+    },
+    "unmatched_foreign_keys": {
+      "Transactions -> Users": 0,
+      "Transactions -> Courses": 0,
+      "Transactions -> Teachers": 0
+    },
+    "row_count_preserved": true
+  },
+  "age_groups": [
+    {
+      "AgeGroup": "Under 18",
+      "Learners": 433,
+      "Enrollments": 1469,
+      "UniqueLearners": 433,
+      "LearnerSharePct": 14.433333333333334,
+      "EnrollmentSharePct": 14.69,
+      "AvgEnrollmentsPerLearner": 3.392609699769053
+    },
+    {
+      "AgeGroup": "18\u201325",
+      "Learners": 1121,
+      "Enrollments": 3732,
+      "UniqueLearners": 1121,
+      "LearnerSharePct": 37.36666666666667,
+      "EnrollmentSharePct": 37.32,
+      "AvgEnrollmentsPerLearner": 3.3291703835860837
+    },
+    {
+      "AgeGroup": "26\u201335",
+      "Learners": 1446,
+      "Enrollments": 4799,
+      "UniqueLearners": 1446,
+      "LearnerSharePct": 48.199999999999996,
+      "EnrollmentSharePct": 47.99,
+      "AvgEnrollmentsPerLearner": 3.31881051175657
+    },
+    {
+      "AgeGroup": "36\u201345",
+      "Learners": 0,
+      "Enrollments": 0,
+      "UniqueLearners": 0,
+      "LearnerSharePct": 0.0,
+      "EnrollmentSharePct": 0.0,
+      "AvgEnrollmentsPerLearner": null
+    },
+    {
+      "AgeGroup": "46+",
+      "Learners": 0,
+      "Enrollments": 0,
+      "UniqueLearners": 0,
+      "LearnerSharePct": 0.0,
+      "EnrollmentSharePct": 0.0,
+      "AvgEnrollmentsPerLearner": null
+    }
+  ],
+  "gender": [
+    {
+      "Gender": "Female",
+      "Learners": 1520,
+      "Enrollments": 5078,
+      "LearnerSharePct": 50.66666666666667,
+      "EnrollmentSharePct": 50.78,
+      "AvgEnrollmentsPerLearner": 3.3407894736842105
+    },
+    {
+      "Gender": "Male",
+      "Learners": 1480,
+      "Enrollments": 4922,
+      "LearnerSharePct": 49.333333333333336,
+      "EnrollmentSharePct": 49.220000000000006,
+      "AvgEnrollmentsPerLearner": 3.325675675675676
+    }
+  ],
+  "category": [
+    {
+      "CourseCategory": "Data Science",
+      "Enrollments": 916,
+      "RecordedAmount": 77052.32,
+      "EnrollmentSharePct": 9.16,
+      "CPI": 109.92
+    },
+    {
+      "CourseCategory": "Finance",
+      "Enrollments": 864,
+      "RecordedAmount": 28106.2,
+      "EnrollmentSharePct": 8.64,
+      "CPI": 103.67999999999999
+    },
+    {
+      "CourseCategory": "Web Development",
+      "Enrollments": 844,
+      "RecordedAmount": 16682.15,
+      "EnrollmentSharePct": 8.44,
+      "CPI": 101.27999999999999
+    },
+    {
+      "CourseCategory": "Business",
+      "Enrollments": 833,
+      "RecordedAmount": 181527.58000000002,
+      "EnrollmentSharePct": 8.33,
+      "CPI": 99.96
+    },
+    {
+      "CourseCategory": "Project Management",
+      "Enrollments": 829,
+      "RecordedAmount": 169103.21,
+      "EnrollmentSharePct": 8.290000000000001,
+      "CPI": 99.47999999999999
+    },
+    {
+      "CourseCategory": "Artificial Intelligence",
+      "Enrollments": 829,
+      "RecordedAmount": 202750.66999999998,
+      "EnrollmentSharePct": 8.290000000000001,
+      "CPI": 99.47999999999999
+    },
+    {
+      "CourseCategory": "Design",
+      "Enrollments": 827,
+      "RecordedAmount": 43113.72,
+      "EnrollmentSharePct": 8.27,
+      "CPI": 99.24
+    },
+    {
+      "CourseCategory": "Cybersecurity",
+      "Enrollments": 819,
+      "RecordedAmount": 59139.0,
+      "EnrollmentSharePct": 8.19,
+      "CPI": 98.28
+    },
+    {
+      "CourseCategory": "Machine Learning",
+      "Enrollments": 819,
+      "RecordedAmount": 133.38,
+      "EnrollmentSharePct": 8.19,
+      "CPI": 98.28
+    },
+    {
+      "CourseCategory": "Digital Marketing",
+      "Enrollments": 808,
+      "RecordedAmount": 56261.32,
+      "EnrollmentSharePct": 8.08,
+      "CPI": 96.96
+    },
+    {
+      "CourseCategory": "Programming",
+      "Enrollments": 806,
+      "RecordedAmount": 77453.92,
+      "EnrollmentSharePct": 8.06,
+      "CPI": 96.72
+    },
+    {
+      "CourseCategory": "Marketing",
+      "Enrollments": 806,
+      "RecordedAmount": 0.0,
+      "EnrollmentSharePct": 8.06,
+      "CPI": 96.72
+    }
+  ],
+  "course_level": [
+    {
+      "CourseLevel": "Beginner",
+      "Enrollments": 3573,
+      "Free": 2395,
+      "Paid": 1178,
+      "SharePct": 35.730000000000004,
+      "FreeShareWithinLevelPct": 67.03050657710608,
+      "PaidShareWithinLevelPct": 32.969493422893926
+    },
+    {
+      "CourseLevel": "Intermediate",
+      "Enrollments": 2952,
+      "Free": 2003,
+      "Paid": 949,
+      "SharePct": 29.520000000000003,
+      "FreeShareWithinLevelPct": 67.85230352303523,
+      "PaidShareWithinLevelPct": 32.14769647696477
+    },
+    {
+      "CourseLevel": "Advanced",
+      "Enrollments": 3475,
+      "Free": 2005,
+      "Paid": 1470,
+      "SharePct": 34.75,
+      "FreeShareWithinLevelPct": 57.697841726618705,
+      "PaidShareWithinLevelPct": 42.302158273381295
+    }
+  ],
+  "monthly": [
+    {
+      "index": "2025-01",
+      "Enrollments": 833,
+      "RecordedAmount": 83039.7
+    },
+    {
+      "index": "2025-02",
+      "Enrollments": 766,
+      "RecordedAmount": 66983.84
+    },
+    {
+      "index": "2025-03",
+      "Enrollments": 857,
+      "RecordedAmount": 81619.62
+    },
+    {
+      "index": "2025-04",
+      "Enrollments": 831,
+      "RecordedAmount": 78656.48
+    },
+    {
+      "index": "2025-05",
+      "Enrollments": 825,
+      "RecordedAmount": 72283.85
+    },
+    {
+      "index": "2025-06",
+      "Enrollments": 899,
+      "RecordedAmount": 80465.73
+    },
+    {
+      "index": "2025-07",
+      "Enrollments": 826,
+      "RecordedAmount": 72381.81
+    },
+    {
+      "index": "2025-08",
+      "Enrollments": 844,
+      "RecordedAmount": 67602.5
+    },
+    {
+      "index": "2025-09",
+      "Enrollments": 870,
+      "RecordedAmount": 81051.05
+    },
+    {
+      "index": "2025-10",
+      "Enrollments": 762,
+      "RecordedAmount": 71287.01
+    },
+    {
+      "index": "2025-11",
+      "Enrollments": 869,
+      "RecordedAmount": 83352.94
+    },
+    {
+      "index": "2025-12",
+      "Enrollments": 818,
+      "RecordedAmount": 72598.94
+    }
+  ],
+  "amount": {
+    "recorded_amount_workbook_units": 911323.47,
+    "paid_enrollments": 3597,
+    "free_enrollments": 6403,
+    "average_paid_amount": 253.35653878231858,
+    "median_paid_amount": 285.05
+  },
+  "behavior": {
+    "mean_enrollments_per_learner": 3.3333333333333335,
+    "median_enrollments_per_learner": 1.0,
+    "top_10_percent_enrollment_share_pct": 42.34,
+    "gini": 0.5458752666666666,
+    "enrollment_frequency": {
+      "1": 1620,
+      "2": 612,
+      "3": 186,
+      "4": 128,
+      "9": 1,
+      "10": 4,
+      "11": 31,
+      "12": 72,
+      "13": 122,
+      "14": 132,
+      "15": 74,
+      "16": 18
+    }
+  },
+  "exploratory_course_correlations": {
+    "rating": {
+      "pearson_r": 0.2940098107132678,
+      "p_value": 0.022599805725541114
+    },
+    "price": {
+      "pearson_r": -0.1633563209896594,
+      "p_value": 0.21234913755183668
+    },
+    "duration": {
+      "pearson_r": -0.10341350519192412,
+      "p_value": 0.43169266746921725
+    }
+  },
+  "teacher_concentration": {
+    "top_two_teacher_ids": [
+      "TC00042",
+      "TC00040"
+    ],
+    "top_two_assignment_share_pct": 60.86
+  },
+  "gender_category_chi_square_exploratory": {
+    "chi2": 8.774031257985586,
+    "p_value": 0.6427413126240817,
+    "cramers_v": 0.029620991303441528,
+    "degrees_of_freedom": 11
+  }
+}
